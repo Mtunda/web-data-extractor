@@ -1,0 +1,17 @@
+{
+  "base_url": "https://example.com/jobs",
+  "pagination": {
+    "enabled": true,
+    "page_param": "page",
+    "start": 1,
+    "end": 3
+  },
+  "selectors": {
+    "container": "div.job-card",
+    "title": "h2.title",
+    "company": "span.company",
+    "location": "span.location",
+    "link": "a::attr(href)"
+  }
+}
+
